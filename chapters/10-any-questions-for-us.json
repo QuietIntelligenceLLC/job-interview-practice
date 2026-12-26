@@ -1,0 +1,29 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "The question"
+  },
+  {
+   "startTime": 31.1,
+   "title": "Your turn"
+  },
+  {
+   "startTime": 78.1,
+   "title": "What they want to hear"
+  },
+  {
+   "startTime": 115.2,
+   "title": "A good answer"
+  },
+  {
+   "startTime": 165.6,
+   "title": "Your turn again"
+  },
+  {
+   "startTime": 217.9,
+   "title": "The follow-up"
+  }
+ ]
+}
